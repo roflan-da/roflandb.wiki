@@ -1,1 +1,1 @@
-Welcome to the roflandb wiki!
+[https://github.com/roflan-da/roflandb/wiki/Quickstart](Quick start)
