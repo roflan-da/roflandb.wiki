@@ -1,1 +1,1 @@
-[Quick start]([https://github.com/roflan-da/roflandb/wiki/Quickstart](Quick start))
+[Quickstart](https://github.com/roflan-da/roflandb/wiki/Quickstart)
