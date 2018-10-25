@@ -10,3 +10,26 @@
 * Создаём новую ветку.  
 Имя ветки должно иметь вид формат "#<номер-таска>-<краткое-называние-без-пробелов>"  
 Например ```git checkout -b "#7-change-hierarchy"```
+
+## Шаг 2
+Находясь в своей ветке, делаем таск. Коммитим все изменения.  
+При первом коммите появится такая ошибка
+```
+fatal: The current branch #7-change-hierarchy has no upstream branch.
+To push the current branch and set the remote as upstream, use
+    git push --set-upstream origin #7-change-hierarchy
+```
+Копируем, вставляем, исполняем предложенную команду. При этом название ветки необходимо взять в кавычки  
+```git push --set-upstream origin "#7-change-hierarchy"```
+
+## Шаг 3
+Готовый функционал либо сами мерджим в dev.  
+Либо, пул ревест.
+* Выбираем на гитхабе нашу ветку
+![](https://image.ibb.co/ina5WV/2.png)
+Жмякаем на кнопку
+![](https://image.ibb.co/d7a5WV/3.png)
+
+!!!ВАЖНО. Выбираем правильный проект и исполнителя.
+![](https://image.ibb.co/b7FxBV/4.png)
+Создаём пул реквест
