@@ -1,4 +1,5 @@
 Стайлгайд https://github.com/msporyshev/fefuauv-styleguide
+Все хедеры хранить в подпапке inc
 
 ### Полезные ссылки
 [Quickstart](https://github.com/roflan-da/roflandb/wiki/Quickstart)  
