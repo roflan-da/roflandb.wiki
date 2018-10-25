@@ -1,4 +1,4 @@
-Стайлгайд https://github.com/msporyshev/fefuauv-styleguide
+Стайлгайд https://github.com/msporyshev/fefuauv-styleguide  
 Все хедеры хранить в подпапке inc
 
 ### Полезные ссылки
