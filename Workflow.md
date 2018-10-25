@@ -30,6 +30,6 @@ To push the current branch and set the remote as upstream, use
 Жмякаем на кнопку
 ![](https://image.ibb.co/d7a5WV/3.png)
 
-!!!ВАЖНО. Выбираем правильный проект и исполнителя.
+!!!ВАЖНО. Выбираем правильный проект, ветку **dev** и исполнителя.
 ![](https://image.ibb.co/b7FxBV/4.png)
 Создаём пул реквест
