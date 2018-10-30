@@ -33,3 +33,8 @@ To push the current branch and set the remote as upstream, use
 !!!ВАЖНО. Выбираем правильный проект, ветку **dev** и исполнителя.
 ![](https://image.ibb.co/eyVxBV/4.png)
 Создаём пул реквест
+
+## Как переключиться на ветку
+
+1. ```git branch "name" "origin/name"```
+2. ```git checkout "name"```
