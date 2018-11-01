@@ -38,3 +38,9 @@ To push the current branch and set the remote as upstream, use
 
 1. ```git branch "name" "origin/name"```
 2. ```git checkout "name"```
+
+## Как запустить флекс с бизоном
+1. bison parser_name.y
+2. инклудим полученый хэдер в lexer.name.l
+3. flex lexer_name.l
+4. gcc lex.yy.cc parser_name.tab.c -O executable_name
